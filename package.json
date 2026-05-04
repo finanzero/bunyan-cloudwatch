@@ -32,6 +32,6 @@
     "proxyquire": "^1.5.0",
     "safe-json-stringify": "^1.0.4",
     "sinon": "^1.14.1",
-    "uuid": "^2.0.1"
+    "uuid": "^14.0.0"
   }
 }
